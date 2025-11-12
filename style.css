@@ -1,0 +1,96 @@
+head {
+    display: none;
+}
+
+body {
+    display: block;
+    color: rgb(109, 48, 28);
+    margin: 0;
+    text-align: center;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.top-container {
+    background-color: rgb(245, 228, 222);
+    position: relative;
+    padding-top: 100px;
+}
+
+.hawk {
+    position:absolute;
+    top: 30px;
+    right: 300px;
+}
+
+h1 {
+    font-size: 5.625rem;
+    margin:50px auto 0px auto;
+}
+
+.middle-container {
+    background-color: rgb(255, 255, 255);
+    padding: 50px 0px;
+}
+
+.mb-0 {
+    width: 30%;
+    margin: auto;
+}
+
+hr {
+    border: dotted 6px rgb(245, 228, 222);
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 50%;
+    margin: 100px auto 0 auto;
+    text-align: center;
+    row-gap: 2rem;
+}
+
+p {
+    line-height: 2;
+}
+
+.business-img {
+    width: 50%;
+    margin-left: 30px;
+}
+
+.btn {
+    background: rgb(109, 48, 28);
+    border-radius: 8px;
+    color: white;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+}
+
+.bottom-container {
+    background-color: rgb(113, 70, 56);
+    padding: 50px 0 20px;
+    margin-top: 100px;
+}
+
+.copyright {
+    color: white;
+    font-size: 0.75rem;
+    padding: 20px 0;
+}
+
+.tindog-img, 
+.moveit-img {
+    display: block;
+    max-width: 100%;
+    width: 300px;
+    border: 2px solid rgb(109, 48, 28);
+    border-radius: 8px;
+    margin-right: 10px;
+    height: auto;
+    margin: 1rem auto;
+}
